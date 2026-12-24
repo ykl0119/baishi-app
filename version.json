@@ -1,1 +1,1 @@
-{"code": 9, "name": "1.8", "note": "新增客户档案本：治丧家庭建档，头七/五七/七七/百日/周年自动推算，14天内祭日自动提醒；新增库存预警：品项在库数量与预警线，低于即标红提示补货。", "apk": "https://cdn.jsdelivr.net/gh/ykl0119/baishi-app@main/baishi-v1.8.apk"}
+{"code": 10, "name": "1.8.1", "note": "新增客户档案本（治丧家庭记录+头七五七百日周年自动提醒）与库存预警；更新改为双通道：APP内下载安装/浏览器下载，安装失败可换通道重试。", "apk": "https://cdn.jsdelivr.net/gh/ykl0119/baishi-app@main/baishi-v1.8.1.apk"}
