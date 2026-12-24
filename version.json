@@ -1,1 +1,1 @@
-{"code": 10, "name": "1.8.1", "note": "新增客户档案本（治丧家庭记录+头七五七百日周年自动提醒）与库存预警；更新改为双通道：APP内下载安装/浏览器下载，安装失败可换通道重试。", "apk": "https://cdn.jsdelivr.net/gh/ykl0119/baishi-app@main/baishi-v1.8.1.apk"}
+{"code": 11, "name": "1.8.2", "note": "修复APP内安装：下载完成后经应用自有通道交给安装器，解决部分机型“解析包出现问题”；仍保留浏览器下载备用通道。", "apk": "https://cdn.jsdelivr.net/gh/ykl0119/baishi-app@main/baishi-v1.8.2.apk"}
