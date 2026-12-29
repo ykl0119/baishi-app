@@ -1,1 +1,1 @@
-{"code": 12, "name": "1.9", "note": "版面重构：底部四个标签（首页/对练/知识/更多），其余功能收进首页宫格与「更多」；知识页改为折叠抽屉，新增骨灰盒 21 种木材图鉴（按档位分组，含优缺点、适合款式、验货要点）与合规红线。", "apk": "https://cdn.jsdelivr.net/gh/ykl0119/baishi-app@main/baishi-v1.9.apk"}
+{"code": 13, "name": "1.10", "note": "木材图鉴加入 21 种骨灰盒木材的纹理图，一种一图、按档位排列；图为材质特征示意，标注以实物为准。", "apk": "https://cdn.jsdelivr.net/gh/ykl0119/baishi-app@main/baishi-v1.10.apk"}
